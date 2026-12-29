@@ -1,0 +1,31 @@
+# Build output and caches
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+coverage/
+__pycache__/
+*.pyc
+*.log
+
+# Personal settings and editor files
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.claude/
+
+# Keys and secrets: never commit
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+key.properties
+.env*
+
+# App packages
+*.apk
+*.aab
+*.ipa

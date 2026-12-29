@@ -1,0 +1,51 @@
+id,name,lat,lon,yon,tur,kaynak
+dortyol,Dörtyol denetim istasyonu,36.82112,36.19926,,,overture
+kazanli,Kazanlı denetim istasyonu,36.84635,34.72401,,,overture
+manavgat,Manavgat denetim istasyonu,36.89020,31.22750,,,overture
+yenice,Yenice denetim istasyonu,36.98255,35.10422,,,overture
+camalan,Çamalan denetim istasyonu,37.19519,34.83959,iki,,overture
+sanliurfa-otoyol,Şanlıurfa otoyol denetim istasyonu,37.26526,38.79800,iki,,overture
+kadinhani,Kadınhanı denetim istasyonu,38.27006,32.09455,iki,,overture
+malatya-ikizce,Malatya İkizce denetim istasyonu,38.32642,38.18622,,,overture
+sandikli,Sandıklı denetim istasyonu,38.44845,30.26164,,kantar,overture; uyduda seçilemedi
+elazig-bingol,Elazığ Bingöl yolu denetim istasyonu,38.58153,39.37501,,,overture
+manisa,Manisa denetim istasyonu,38.65683,27.44694,,,overture
+aliaga,Aliağa denetim istasyonu,38.75752,26.95534,,kantar,overture; uyduda seçilemedi
+afyon,Afyon denetim istasyonu,38.78367,30.55513,iki,,overture
+kirsehir-orcun,Kırşehir Örcün denetim istasyonu,39.25302,34.12396,,,overture
+taniktepe,Tanıktepe denetim istasyonu,39.54862,43.93968,,,overture
+sivas-kayseri,Sivas Kayseri yolu denetim istasyonu,39.62036,37.01741,,,overture
+eskisehir-ankara,Eskişehir Ankara yolu denetim istasyonu,39.63873,30.80326,,,overture
+balikesir,Balıkesir denetim istasyonu,39.69229,27.95629,,,overture
+golbasi,Gölbaşı denetim istasyonu,39.71314,32.81534,iki,,overture
+erzincan-akyazi,Erzincan Akyazı denetim istasyonu,39.71437,39.58195,iki,,overture
+sivas-ankara,Sivas Ankara yolu denetim istasyonu,39.71855,36.84360,iki,,overture
+sivas-dogu,Sivas denetim istasyonu,39.79455,37.10579,iki,,overture
+ankara-eskisehir,Ankara Eskişehir yolu denetim istasyonu,39.811754,32.556023,,,osm way/229547831; uyduda kuzey tarafta görüldü
+inegol,İnegöl denetim istasyonu,40.065937,29.563077,iki,,osm; karşı taraf uyduda görüldü
+gemlik,Gemlik denetim istasyonu,40.42341,29.20661,,,overture
+yenicaga,Yeniçağa denetim istasyonu,40.77900,32.06090,iki,,overture
+tuzla,Tuzla denetim istasyonu,40.83166,29.33328,,,overture
+akoluk,Akoluk denetim istasyonu,40.91490,39.72142,,,overture
+kesap,Keşap denetim istasyonu,40.95358,38.59916,,,overture
+camlica,Çamlıca gişeleri denetim istasyonu,40.99360,29.17080,iki,,yayımlanmış adres (TEM Çamlıca gişeleri); uyduda görüldü
+mahmutbey,Mahmutbey gişeleri denetim istasyonu,41.06348,28.79870,iki,,overture
+omerli,Ömerli denetim istasyonu,41.09512,29.39063,,,overture
+tekeli,Tekeli denetim istasyonu,41.10180,36.11269,,,overture
+samsun-ankara,Samsun Ankara yolu denetim istasyonu,41.21259,36.12299,,,overture
+samsun-d795,Samsun denetim istasyonu,41.29185,36.23144,,kantar,osm node/4956896288; uyduda seçilemedi
+hasdal,Hasdal denetim istasyonu,41.13747,28.92670,,,overture
+hopa-dag,Hopa Çamlıköy denetim istasyonu,41.37738,41.37085,,,overture
+hopa-deniz,Hopa Çamlıköy denetim istasyonu,41.37766,41.36583,,,overture
+edirne-gise,Edirne gişeleri denetim istasyonu,41.660655,26.628945,iki,,osm; iki yön yayımlanmış adresten
+kirikkale,Kırıkkale denetim istasyonu,39.8993,33.4313,,,osm
+elmadag,Elmadağ denetim istasyonu,39.944676,33.295089,,,osm
+amasya-bogazkoy,Amasya Boğazköy denetim istasyonu,40.733163,35.771946,,,osm
+akyazi-dogu,Akyazı KMO denetim istasyonu,40.738565,30.636749,,,osm
+akyazi-bati,Akyazı KMO denetim istasyonu,40.73877,30.636776,,,osm
+kesap-bati,Keşap denetim istasyonu,40.9556,38.6018,,,osm
+kinali,Silivri Kınalı denetim istasyonu,41.071294,28.115437,,,osm
+samsun-ordu,Samsun Ordu yolu denetim istasyonu,41.234424,36.525759,,,osm
+catalca-dogu,Çatalca KMO denetim istasyonu,41.165095,28.370427,,,osm
+catalca-bati,Çatalca KMO denetim istasyonu,41.165962,28.373028,,,osm
+karamursel,Karamürsel Tepeköy denetim istasyonu,40.69545,29.63910,,,kullanıcı bildirdi + ihale ilanı (Tepeköy mevkii) + uydu
